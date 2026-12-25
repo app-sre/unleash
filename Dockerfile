@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/nodejs-24-minimal:9.9-1797544331@sha256:5785218bfa0dbaf6e09bf1f3962ec347fb30907ae1dfd8482832328623cc5e54 AS base
+FROM registry.access.redhat.com/ubi9/nodejs-24-minimal:9.9-1798034796@sha256:3eec700861f339af1ba0b5c9101c2e16a46b16a9dc6891d692a48c53d6da65b1 AS base
 COPY LICENSE /licenses/LICENSE
 USER 1001
 
